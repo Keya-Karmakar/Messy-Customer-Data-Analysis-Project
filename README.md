@@ -63,12 +63,17 @@ MESSY CUSTOMER SALES PROJECT/
 │   └── 04_Data_Exploratory_Analysis.ipynb
 │
 ├── 📁 CHART IMAGES/
-│    ├──
-│    ├──
-│    ├── 
-│    ├── 
-│    ├──
-│    ├──
+│    ├──01_City_Wise_Total_Amount.png
+│    ├──02_City_Wise_Total_Customer.png
+│    ├──03_Last_Purchase_Date_Wise_Purchase.png
+│    ├──04_Average_Purchase_Amount_Gender_Wise_-_City_Wise
+│    ├──05_06_Monthly_Total_&_Average_PurchaseAmount
+│    ├──07_Gender-Wise_Feedback_Score_vs_Average_Purchase_Amount
+│    ├──08_City_Wise_Purchase_Amount_Sales_Percentage
+│    ├──09_Distribution_Of_Customer_Purchase_Amount
+│    ├──10_11_Average_Purchase_Amount_&_Customer_Distribution_By Gender
+│    ├──12_Customer_Data_Correlation_Heatmap
+│    ├──13_Customer_Age_VS_Purchase_Amount
 │
 ├── 📁 REPORTS/
     ├──KPI.txt

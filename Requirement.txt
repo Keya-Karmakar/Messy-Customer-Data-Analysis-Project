@@ -1,0 +1,12 @@
+## Tool
+
+1. VS Code
+2. Jupyter Notebook
+
+## Language & Library
+
+1. Python 3.X.X. Version
+2. Numpy
+3. Pandas
+4. Matplotlib
+5. Seaborn
